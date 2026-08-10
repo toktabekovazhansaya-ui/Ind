@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KAZAKHSTAN — Where the steppe meets the sky</title>
+<meta name="description" content="Discover Kazakhstan — the Great Steppe, mountains, lakes, horses, food, traditions and modern cities.">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#0b0b09;color:#f4efe6;font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+img{width:100%;height:100%;object-fit:cover;display:block}
+.hero{height:100vh;min-height:650px;position:relative;overflow:hidden;background:#333}
+.hero img{position:absolute;inset:0;filter:brightness(.58);transform:scale(1.04)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(0,0,0,.82))}
+.nav{position:fixed;z-index:20;top:0;left:0;right:0;padding:28px 5%;display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:3px;text-transform:uppercase}
+.navlinks{display:flex;gap:28px}
+.heroText{position:absolute;z-index:3;left:7%;bottom:9%;right:7%}
+.kicker{font-size:11px;letter-spacing:5px;text-transform:uppercase;color:#d0bd9b;margin-bottom:25px}
+h1{font-size:clamp(60px,14vw,190px);line-height:.78;letter-spacing:-8px;margin:0;font-weight:700}
+.subtitle{font-family:Georgia,serif;font-style:italic;font-size:clamp(22px,3vw,38px);margin-top:35px}
+.button{display:inline-block;border:1px solid rgba(255,255,255,.6);border-radius:50px;padding:17px 27px;margin-top:35px;font-size:10px;letter-spacing:3px;text-transform:uppercase;transition:.3s}
+.button:hover{background:#fff;color:#111}
+section{padding:120px 7%;max-width:1500px;margin:auto}
+.eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#a99470;margin-bottom:35px}
+h2{font-size:clamp(50px,8vw,120px);line-height:.88;letter-spacing:-5px;margin:0 0 35px}
+.serif{font-family:Georgia,serif;font-style:italic;font-weight:normal}
+.intro{max-width:650px;margin-left:auto;color:#aaa59b;font-size:18px;line-height:1.65}
+.grid2{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;margin-top:80px}
+.card{position:relative;height:600px;overflow:hidden;background:#24231f}
+.card.small{height:450px;margin-top:130px}
+.card img{transition:transform .8s}
+.card:hover img{transform:scale(1.05)}
+.card:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(0,0,0,.8))}
+.caption{position:absolute;z-index:2;left:25px;bottom:25px}
+.caption b{font-size:12px;letter-spacing:2px;text-transform:uppercase}
+.caption span{display:block;font:italic 16px Georgia,serif;color:#c9c1b2;margin-top:7px}
+.darkImage{position:relative;min-height:720px;display:flex;align-items:center;overflow:hidden;padding:10% 7%;max-width:none}
+.darkImage>img{position:absolute;inset:0;filter:brightness(.42)}
+.darkImage:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.8),transparent)}
+.overlay{position:relative;z-index:2;max-width:750px}
+.overlay p{color:#c4beb3;font-size:18px;line-height:1.7;max-width:580px}
+.food{background:#eee7da;color:#171613}
+.food .intro{color:#665f54}
+.foodgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:70px}
+.foodcard{height:450px;position:relative;overflow:hidden;background:#bbb}
+.foodcard img{transition:.8s}
+.foodcard:hover img{transform:scale(1.06)}
+.foodcard:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.8))}
+.foodcard div{position:absolute;z-index:2;bottom:22px;left:20px;color:white}
+.foodcard h3{font:normal 27px Georgia,serif;margin:8px 0}
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:center}
+.tall{height:680px}
+.list{border-top:1px solid #333;margin-top:50px}
+.list div{padding:20px 0;border-bottom:1px solid #333;display:flex;justify-content:space-between;color:#aaa}
+.light{background:#e5ded1;color:#171613;max-width:none}
+.light .list{border-color:#aaa}
+.light .list div{border-color:#aaa;color:#4e4a43}
+.places{display:flex;gap:15px;overflow:auto;margin-top:70px;padding-bottom:15px}
+.place{flex:0 0 330px;height:500px;position:relative;overflow:hidden}
+.place:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.85))}
+.place img{transition:.8s}
+.place:hover img{transform:scale(1.06)}
+.place div{position:absolute;z-index:2;left:20px;bottom:20px}
+.place h3{font:normal 34px Georgia,serif;margin:7px 0}
+.final{height:90vh;min-height:600px;position:relative;display:flex;align-items:end;overflow:hidden;max-width:none}
+.final img{position:absolute;inset:0;filter:brightness(.48)}
+.final:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,rgba(0,0,0,.9))}
+.finalText{position:relative;z-index:2;padding:7%;width:100%}
+.finalText h2{max-width:1000px}
+footer{padding:25px 7%;display:flex;justify-content:space-between;color:#77736b;font-size:9px;letter-spacing:2px;text-transform:uppercase}
+@media(max-width:800px){
+.navlinks{display:none}.nav{padding:22px 5%}
+section{padding:90px 6%}.grid2,.split{grid-template-columns:1fr;gap:15px}
+.card,.tall{height:500px}.card.small{height:350px;margin-top:0}
+.foodgrid{grid-template-columns:1fr 1fr}.foodcard{height:330px}
+h1{letter-spacing:-4px}.darkImage{min-height:650px}
+}
+@media(max-width:500px){
+.foodgrid{grid-template-columns:1fr}.foodcard{height:380px}
+h2{letter-spacing:-3px}.intro{font-size:16px}
+footer{flex-direction:column;gap:12px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+<a href="#home">KAZAKHSTAN</a>
+<nav class="navlinks">
+<a href="#land">The Land</a>
+<a href="#horse">The Horse</a>
+<a href="#taste">Taste</a>
+<a href="#traditions">Traditions</a>
+<a href="#places">Places</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home" style="padding:0;max-width:none">
+<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kazakhstan%20steppe%20Almaty%20Province%20%281%29%20horses.jpg" alt="Kazakhstan steppe and horses">
+<div class="heroText">
+<div class="kicker">Central Asia · The Great Steppe</div>
+<h1>KAZAKHSTAN</h1>
+<div class="subtitle">Where the steppe meets the sky.</div>
+<a class="button" href="#land">Explore</a>
+</div>
+</section>
+
+<section id="land">
+<div class="eyebrow">01 · The Land</div>
+<h2>A country<br><span class="serif">without edges.</span></h2>
+<p class="intro">From endless golden steppe to snow-covered peaks, turquoise alpine lakes, deep canyons and vast deserts, Kazakhstan is defined by extraordinary scale.</p>
+<div class="grid2">
+<div class="card"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Charyn%20canyon.jpg" alt="Charyn Canyon"><div class="caption"><b>Charyn Canyon</b><span>Almaty Region</span></div></div>
+<div class="card small"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kolsai%20lakes.jpg" alt="Kolsai Lakes"><div class="caption"><b>Kolsai Lakes</b><span>Mountain country</span></div></div>
+</div>
+</section>
+
+<section class="darkImage" id="horse">
+<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kazakh%20Horses%20%2820151211%20163326%29%20%2823382360244%29.jpg" alt="Kazakh horses">
+<div class="overlay">
+<div class="eyebrow">02 · The Horse</div>
+<h2>Born<br><span class="serif">to roam.</span></h2>
+<p>For centuries, the horse has been more than transport. It has been a companion, a source of freedom and a central part of nomadic life. Kumis, kokpar and equestrian traditions remain deeply woven into Kazakh culture.</p>
+</div>
+</section>
+
+<section class="food" id="taste">
+<div class="eyebrow">03 · Taste of Kazakhstan</div>
+<h2>Food made<br>for <span class="serif">gathering.</span></h2>
+<p class="intro">Kazakh cuisine grew from the rhythm of nomadic life: generous, hearty and deeply connected to hospitality.</p>
+<div class="foodgrid">
+<div class="foodcard"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kazakh%20beshbarmak.jpg" alt="Beshbarmak"><div><small>01</small><h3>Beshbarmak</h3></div></div>
+<div class="foodcard"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kazakh%20Baursak.jpg" alt="Baursaki"><div><small>02</small><h3>Baursaki</h3></div></div>
+<div class="foodcard"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kazakh%20beshbarmak.jpg" alt="Kazy"><div><small>03</small><h3>Kazy</h3></div></div>
+<div class="foodcard"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kazakh%20yurt.jpg" alt="Kumis and nomadic culture"><div><small>04</small><h3>Kumis</h3></div></div>
+</div>
+</section>
+
+<section class="light" id="traditions">
+<div class="split">
+<div class="card tall"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kazakh%20yurt.jpg" alt="Kazakh yurt"></div>
+<div>
+<div class="eyebrow">04 · Traditions</div>
+<h2>The past<br><span class="serif">is alive.</span></h2>
+<p class="intro">Ancient traditions continue to shape contemporary Kazakh identity through music, craft, celebration, dress and hospitality.</p>
+<div class="list">
+<div><span>Dombra</span><span>01</span></div>
+<div><span>Yurt</span><span>02</span></div>
+<div><span>National ornaments</span><span>03</span></div>
+<div><span>Nauryz</span><span>04</span></div>
+<div><span>Hospitality</span><span>05</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="yurt">
+<div class="eyebrow">05 · The Yurt</div>
+<h2>A home beneath<br>the <span class="serif">sky.</span></h2>
+<p class="intro">The yurt was designed around movement. Its circular form, wooden frame and felt covering allowed nomadic families to create a home that could travel with them.</p>
+<div class="grid2">
+<div class="card"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kazakhyurt.jpg" alt="Traditional Kazakh yurt"><div class="caption"><b>Shanyrak</b><span>A symbol of family and home</span></div></div>
+<div>
+<div class="list">
+<div><span>Shanyrak</span><span>The crown of the yurt</span></div>
+<div><span>Kerege</span><span>Folding lattice walls</span></div>
+<div><span>Uyk</span><span>Roof poles</span></div>
+<div><span>Felt</span><span>Natural insulation</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="darkImage" id="sound">
+<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kazakh%20dombra.jpg" alt="Kazakh dombra">
+<div class="overlay">
+<div class="eyebrow">06 · The Sound of the Steppe</div>
+<h2>Listen to<br><span class="serif">the silence.</span></h2>
+<p>The two-string dombra carries stories across generations. Its sound is intimate, rhythmic and inseparable from the landscape.</p>
+</div>
+</section>
+
+<section class="light" id="modern">
+<div class="eyebrow">07 · Modern Kazakhstan</div>
+<h2>Ancient roots.<br><span class="serif">New horizons.</span></h2>
+<div class="grid2">
+<div class="card"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Almaty%2C%20Kazakhstan.jpg" alt="Almaty Kazakhstan"><div class="caption"><b>Almaty</b><span>Mountains · Culture · Creative energy</span></div></div>
+<div class="card small"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Astana-kazakhstan.JPG" alt="Astana Kazakhstan"><div class="caption"><b>Astana</b><span>Architecture · Technology · Future</span></div></div>
+</div>
+</section>
+
+<section id="places">
+<div class="eyebrow">08 · Places to Discover</div>
+<h2>Go<br><span class="serif">further.</span></h2>
+<div class="places">
+<div class="place"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Almaty%20mountains.jpg" alt="Almaty"><div><small>01</small><h3>Almaty</h3></div></div>
+<div class="place"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Astana-kazakhstan.JPG" alt="Astana"><div><small>02</small><h3>Astana</h3></div></div>
+<div class="place"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kolsai%20lake.jpg" alt="Kolsai"><div><small>03</small><h3>Kolsai</h3></div></div>
+<div class="place"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Lake%20Kaindy%2C%20Kazakhstan.jpg" alt="Kaindy"><div><small>04</small><h3>Kaindy</h3></div></div>
+<div class="place"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Charyn%20canyon.jpg" alt="Charyn"><div><small>05</small><h3>Charyn</h3></div></div>
+<div class="place"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Horses%20in%20Mangystau%20Province%2C%20Kazakhstan.jpg" alt="Mangystau"><div><small>06</small><h3>Mangystau</h3></div></div>
+<div class="place"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Shymbulak%2C%20Almaty%20%28P1180182%29.jpg" alt="Shymbulak"><div><small>07</small><h3>Shymbulak</h3></div></div>
+<div class="place"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kazakhyurt.jpg" alt="Turkistan heritage"><div><small>08</small><h3>Turkistan</h3></div></div>
+</div>
+</section>
+
+<section class="final" style="padding:0;max-width:none">
+<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kazakhstan%20steppe%20Zhambyl%20Province%20%283%29.jpg" alt="Kazakhstan steppe at sunset">
+<div class="finalText"><div class="eyebrow">09 · Until next time</div><h2>COME FIND<br>YOUR <span class="serif">HORIZON.</span></h2></div>
+</section>
+</main>
+
+<footer><span>KAZAKHSTAN</span><span>Where the steppe meets the sky</span><span>2026</span></footer>
+</body>
+</html>
